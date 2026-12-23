@@ -14,24 +14,24 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231B1335'/%3E%3Cpath d='M24 16H9m6-6-6 6 6 6' fill='none' stroke='%23F5A524' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="claude:search" content="דף הנחיתה של דניאל וקנין למסע אופנועים בדרך המשי, מיוון עד אולן בטור במונגוליה, יציאה במאי 2027. מיועד לחברות שיכולות להצטרף כשותפות: ציוד רכיבה, ציוד לאופנוע, אופנוע וציוד צילום. שער עם תמונה גדולה ומתחתיו חמש שורות נפתחות: מפת תבליט שרצה לבד לאורך המסלול, עליי, סרטים שמתנגנים בדף ו־25 כתבות ממגזין מוטו לפי נושא, מפת 16 ארצות עם תמונות ואופנועים, ושותפים. שער וחמש דלתות שנפתחות כמו לשוניות, אחת בכל פעם.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap">
 <style>
 /* Layout: closed, the page is one screen: a gate and five doors side by side. A door opens a panel under a sticky row of tabs; nothing else is on the page then. */
 :root{
   color-scheme:dark;
-  --ink:#160F2E; --indigo:#1E2A78; --madder:#E0304A; --madder-deep:#8E1734; --saffron:#F5A524; --glaze:#0D5A5F; --cotton:#F3ECF4;
-  --display:"Assistant","Noto Sans Hebrew","Arial Hebrew",sans-serif; --body:var(--display);
+  --ink:#22364A; --indigo:#2B4259; --madder:#D3F04A; --madder-deep:#2B4259; --saffron:#D3F04A; --glaze:#2B4259; --cotton:#F6F2EA;
+  --display:"Heebo","Assistant","Noto Sans Hebrew","Arial Hebrew",sans-serif; --body:var(--display);
   --gut:clamp(20px,5.6vw,96px); --air:clamp(22px,2.9vw,44px); --gap:clamp(8px,.9vw,14px); --r:clamp(14px,1.5vw,24px); --r2:clamp(9px,1vw,15px);
   --out:cubic-bezier(.23,1,.32,1); --move:cubic-bezier(.65,0,.2,1);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--cotton);font:400 clamp(1.06rem,.98rem + .35vw,1.28rem)/1.5 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;background:var(--ink) url(img/topo.png) center top/max(100%,1100px) auto repeat-y;color:var(--cotton);font:400 clamp(1.06rem,.98rem + .35vw,1.28rem)/1.5 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,video{display:block;max-width:100%;height:auto}
 h1,h2,h3,p,figure,ul,ol{margin:0;padding:0}
 ul,ol{list-style:none}
@@ -44,7 +44,7 @@ bdi{unicode-bidi:isolate}
 /* ---------- gate */
 .gate{position:relative;display:grid;min-height:clamp(330px,49vh,560px);overflow:hidden;isolation:isolate}
 .gate>.pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:47% 58%;z-index:-2;transform-origin:47% 62%}
-.gate::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(22,15,46,.62),rgba(22,15,46,.1) 36%,rgba(22,15,46,0) 55%,rgba(22,15,46,.92))}
+.gate::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(34,54,74,.62),rgba(34,54,74,.1) 36%,rgba(34,54,74,0) 55%,rgba(34,54,74,.92))}
 .gate-in{padding:clamp(18px,3vh,40px) var(--gut) clamp(18px,3vh,36px);display:flex;flex-direction:column;justify-content:space-between;gap:18px}
 h1{font:800 clamp(3.4rem,min(9.4vw,17vh),10rem)/.82 var(--display);letter-spacing:-.045em;display:flex;flex-wrap:wrap;align-items:center;gap:.04em .2em}
 h1 svg{width:.92em;height:.5em;overflow:visible;flex:none}
@@ -55,8 +55,9 @@ h1 svg{width:.92em;height:.5em;overflow:visible;flex:none}
 .nb{white-space:nowrap}.who p{text-wrap:pretty}.who p b{display:block;font-weight:800;font-size:1.28em;margin-bottom:.12em}
 .hey{font-weight:800;font-size:clamp(1.7rem,3vw,3rem);line-height:.9;letter-spacing:-.035em;display:flex;flex-direction:column;align-items:center;gap:.2em;white-space:nowrap}
 .hey svg{width:.62em;height:.62em}
-.at{font-weight:600;font-size:clamp(.94rem,.88rem + .2vw,1.06rem);line-height:1.3;text-shadow:0 1px 10px rgba(10,4,26,.8)}
-.gate .at{position:absolute;left:var(--gut);top:clamp(18px,3vh,40px);text-align:left}
+.at{font-weight:600;font-size:clamp(.94rem,.88rem + .2vw,1.06rem);line-height:1.3;text-shadow:0 1px 10px rgba(12,20,29,.8)}
+.gate .mark{position:absolute;left:var(--gut);top:clamp(16px,2.6vh,34px);z-index:2;display:block}.gate .mark img{display:block;width:clamp(150px,14vw,210px);height:auto}
+.gate .at{position:absolute;left:var(--gut);top:calc(clamp(16px,2.6vh,34px) + clamp(56px,5.4vw,80px));text-align:left}
 
 main{display:grid;gap:var(--gap);padding:var(--gap) var(--gap) 0}
 main>*{min-width:0}
@@ -64,13 +65,13 @@ main>*{min-width:0}
 /* ---------- a bolt */
 .bolt{position:relative;background:linear-gradient(180deg,color-mix(in srgb,var(--dye) 60%,var(--ink)),var(--pan) min(30vh,240px));color:var(--cotton);border-radius:var(--r);overflow:clip}
 /* a strip of painted wood: the eaves of Gandan monastery, where the road ends */
-:root{--p1:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 fill=%22%231D4F86%22/%3E%3Cpath d=%22M0 2.5H40M0 37.5H40%22 stroke=%22%23F5A524%22 stroke-width=%221.6%22/%3E%3Cpath d=%22M4 31V10H31V25H13V17.5H22M4 31H44M-36 31H4%22 fill=%22none%22 stroke=%22%23F3ECF4%22 stroke-width=%223.6%22 stroke-linecap=%22square%22/%3E%3C/svg%3E");--p2:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 fill=%22%237E1830%22/%3E%3Cpath d=%22M0 2.5H40M0 37.5H40%22 stroke=%22%23F5A524%22 stroke-width=%221.6%22/%3E%3Cpath d=%22M20 7L33 20L20 33L7 20Z%22 fill=%22none%22 stroke=%22%23F3ECF4%22 stroke-width=%223%22/%3E%3Cpath d=%22M20 15L25 20L20 25L15 20Z%22 fill=%22%23F5A524%22/%3E%3Cpath d=%22M0 12L8 20L0 28M40 12L32 20L40 28%22 fill=%22none%22 stroke=%22%23F3ECF4%22 stroke-width=%223%22/%3E%3C/svg%3E");--p3:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 fill=%22%230E5559%22/%3E%3Cpath d=%22M0 2.5H40M0 37.5H40%22 stroke=%22%23F5A524%22 stroke-width=%221.6%22/%3E%3Crect x=%2218.0%22 y=%227%22 width=%224%22 height=%223.2%22 fill=%22%23F3ECF4%22/%3E%3Crect x=%2214.0%22 y=%2210.6%22 width=%2212%22 height=%223.2%22 fill=%22%23F3ECF4%22/%3E%3Crect x=%2210.0%22 y=%2214.2%22 width=%2220%22 height=%223.2%22 fill=%22%23F3ECF4%22/%3E%3Crect x=%226.0%22 y=%2217.8%22 width=%2228%22 height=%223.2%22 fill=%22%23F3ECF4%22/%3E%3Crect x=%2210.0%22 y=%2221.4%22 width=%2220%22 height=%223.2%22 fill=%22%23F3ECF4%22/%3E%3Crect x=%2214.0%22 y=%2225%22 width=%2212%22 height=%223.2%22 fill=%22%23F3ECF4%22/%3E%3Crect x=%2218.0%22 y=%2228.6%22 width=%224%22 height=%223.2%22 fill=%22%23F3ECF4%22/%3E%3Crect x=%2217.0%22 y=%2214.2%22 width=%226%22 height=%223.2%22 fill=%22%23E0304A%22/%3E%3Crect x=%2214.0%22 y=%2217.8%22 width=%2212%22 height=%223.2%22 fill=%22%23E0304A%22/%3E%3Crect x=%2217.0%22 y=%2221.4%22 width=%226%22 height=%223.2%22 fill=%22%23E0304A%22/%3E%3Crect x=%22-2.5%22 y=%227%22 width=%225%22 height=%223.2%22 fill=%22%23F5A524%22/%3E%3Crect x=%2237.5%22 y=%227%22 width=%225%22 height=%223.2%22 fill=%22%23F5A524%22/%3E%3Crect x=%22-2.5%22 y=%2228.6%22 width=%225%22 height=%223.2%22 fill=%22%23F5A524%22/%3E%3Crect x=%2237.5%22 y=%2228.6%22 width=%225%22 height=%223.2%22 fill=%22%23F5A524%22/%3E%3C/svg%3E");--p4:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 fill=%22%233A2A7A%22/%3E%3Cpath d=%22M0 2.5H40M0 37.5H40%22 stroke=%22%23F5A524%22 stroke-width=%221.6%22/%3E%3Cpath d=%22M20 34V19M20 19C20 7 5 7 5 15.5C5 22 13.5 21.5 12.5 15.5M20 19C20 7 35 7 35 15.5C35 22 26.5 21.5 27.5 15.5%22 fill=%22none%22 stroke=%22%23F5A524%22 stroke-width=%223.4%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%220%22 cy=%2230%22 r=%222.6%22 fill=%22%23F3ECF4%22/%3E%3Ccircle cx=%2240%22 cy=%2230%22 r=%222.6%22 fill=%22%23F3ECF4%22/%3E%3C/svg%3E");--p5:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 fill=%22%23B3243E%22/%3E%3Cpath d=%22M0 2.5H40M0 37.5H40%22 stroke=%22%23F5A524%22 stroke-width=%221.6%22/%3E%3Cpath d=%22M-2 28H8V12H18V22M12 22H24M42 28H32V12H22%22 fill=%22none%22 stroke=%22%23F3ECF4%22 stroke-width=%223.4%22 stroke-linecap=%22square%22/%3E%3Cpath d=%22M20 30V34%22 stroke=%22%23F5A524%22 stroke-width=%223.4%22/%3E%3C/svg%3E");}
+:root{--p1:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 fill=%22%232B4259%22/%3E%3Cpath d=%22M0 2.5H40M0 37.5H40%22 stroke=%22%23D3F04A%22 stroke-width=%221.6%22/%3E%3Cpath d=%22M4 31V10H31V25H13V17.5H22M4 31H44M-36 31H4%22 fill=%22none%22 stroke=%22%23F6F2EA%22 stroke-width=%223.6%22 stroke-linecap=%22square%22/%3E%3C/svg%3E");--p2:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 fill=%22%232B4259%22/%3E%3Cpath d=%22M0 2.5H40M0 37.5H40%22 stroke=%22%23D3F04A%22 stroke-width=%221.6%22/%3E%3Cpath d=%22M20 7L33 20L20 33L7 20Z%22 fill=%22none%22 stroke=%22%23F6F2EA%22 stroke-width=%223%22/%3E%3Cpath d=%22M20 15L25 20L20 25L15 20Z%22 fill=%22%23D3F04A%22/%3E%3Cpath d=%22M0 12L8 20L0 28M40 12L32 20L40 28%22 fill=%22none%22 stroke=%22%23F6F2EA%22 stroke-width=%223%22/%3E%3C/svg%3E");--p3:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 fill=%22%232B4259%22/%3E%3Cpath d=%22M0 2.5H40M0 37.5H40%22 stroke=%22%23D3F04A%22 stroke-width=%221.6%22/%3E%3Crect x=%2218.0%22 y=%227%22 width=%224%22 height=%223.2%22 fill=%22%23F6F2EA%22/%3E%3Crect x=%2214.0%22 y=%2210.6%22 width=%2212%22 height=%223.2%22 fill=%22%23F6F2EA%22/%3E%3Crect x=%2210.0%22 y=%2214.2%22 width=%2220%22 height=%223.2%22 fill=%22%23F6F2EA%22/%3E%3Crect x=%226.0%22 y=%2217.8%22 width=%2228%22 height=%223.2%22 fill=%22%23F6F2EA%22/%3E%3Crect x=%2210.0%22 y=%2221.4%22 width=%2220%22 height=%223.2%22 fill=%22%23F6F2EA%22/%3E%3Crect x=%2214.0%22 y=%2225%22 width=%2212%22 height=%223.2%22 fill=%22%23F6F2EA%22/%3E%3Crect x=%2218.0%22 y=%2228.6%22 width=%224%22 height=%223.2%22 fill=%22%23F6F2EA%22/%3E%3Crect x=%2217.0%22 y=%2214.2%22 width=%226%22 height=%223.2%22 fill=%22%23D3F04A%22/%3E%3Crect x=%2214.0%22 y=%2217.8%22 width=%2212%22 height=%223.2%22 fill=%22%23D3F04A%22/%3E%3Crect x=%2217.0%22 y=%2221.4%22 width=%226%22 height=%223.2%22 fill=%22%23D3F04A%22/%3E%3Crect x=%22-2.5%22 y=%227%22 width=%225%22 height=%223.2%22 fill=%22%23D3F04A%22/%3E%3Crect x=%2237.5%22 y=%227%22 width=%225%22 height=%223.2%22 fill=%22%23D3F04A%22/%3E%3Crect x=%22-2.5%22 y=%2228.6%22 width=%225%22 height=%223.2%22 fill=%22%23D3F04A%22/%3E%3Crect x=%2237.5%22 y=%2228.6%22 width=%225%22 height=%223.2%22 fill=%22%23D3F04A%22/%3E%3C/svg%3E");--p4:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 fill=%22%232B4259%22/%3E%3Cpath d=%22M0 2.5H40M0 37.5H40%22 stroke=%22%23D3F04A%22 stroke-width=%221.6%22/%3E%3Cpath d=%22M20 34V19M20 19C20 7 5 7 5 15.5C5 22 13.5 21.5 12.5 15.5M20 19C20 7 35 7 35 15.5C35 22 26.5 21.5 27.5 15.5%22 fill=%22none%22 stroke=%22%23D3F04A%22 stroke-width=%223.4%22 stroke-linecap=%22round%22/%3E%3Ccircle cx=%220%22 cy=%2230%22 r=%222.6%22 fill=%22%23F6F2EA%22/%3E%3Ccircle cx=%2240%22 cy=%2230%22 r=%222.6%22 fill=%22%23F6F2EA%22/%3E%3C/svg%3E");--p5:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 fill=%22%23BFDB3A%22/%3E%3Cpath d=%22M0 2.5H40M0 37.5H40%22 stroke=%22%23D3F04A%22 stroke-width=%221.6%22/%3E%3Cpath d=%22M-2 28H8V12H18V22M12 22H24M42 28H32V12H22%22 fill=%22none%22 stroke=%22%23F6F2EA%22 stroke-width=%223.4%22 stroke-linecap=%22square%22/%3E%3Cpath d=%22M20 30V34%22 stroke=%22%23D3F04A%22 stroke-width=%223.4%22/%3E%3C/svg%3E");}
 .band{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--gap);height:clamp(26px,3.6vh,36px)}
 .band i{background:center/auto 100% repeat-x;border-radius:6px}
 .band i:nth-child(1){background-image:var(--p1)}.band i:nth-child(2){background-image:var(--p2)}.band i:nth-child(3){background-image:var(--p3)}.band i:nth-child(4){background-image:var(--p4)}.band i:nth-child(5){background-image:var(--p5)}
 #road{--pat:var(--p1)}#me{--pat:var(--p2)}#films{--pat:var(--p3)}#world{--pat:var(--p4)}#join{--pat:var(--p5)}
 /* an open part: a deep wash of its dye that fades into the page, closed by its own ornament */
-.bolt{--pan:color-mix(in srgb,var(--dye) 14%,#1B1335)}
+.bolt{--pan:color-mix(in srgb,var(--dye) 14%,#1B2C3D)}
 
 /* five doors side by side. Closed, the whole page is one screen. One opens: the doors shrink to a row of tabs that stays on top, and the panel under them is the only thing on the page */
 .doors{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--gap)}
@@ -88,7 +89,7 @@ main{--dh:clamp(150px,22vh,280px);--fitpx:var(--fit);--fit:max(300px,calc(100vh 
 .door i svg{width:20px;height:20px;transition:transform .28s var(--out)}
 .lead{display:flex;align-items:center;gap:10px;padding:2px 6px 0;font-weight:800;font-size:clamp(1.05rem,1rem + .35vw,1.3rem)}
 .lead svg{width:18px;height:18px;color:var(--saffron)}
-@media (hover:hover) and (pointer:fine){.door:hover img{transform:scale(1.05)}.door:hover i{background:var(--madder);color:#fff}.door:not(.on):hover i svg{transform:translateY(3px)}}
+@media (hover:hover) and (pointer:fine){.door:hover img{transform:scale(1.05)}.door:hover i{background:var(--madder);color:#22364A}.door:not(.on):hover i svg{transform:translateY(3px)}}
 .bolt:not([open]){display:none}
 .bolt>summary{display:none}
 /* one is open: it becomes a tab that runs into its panel, the others step back */
@@ -98,10 +99,10 @@ main{--st:color-mix(in srgb,var(--cotton) 64%,transparent)}
 .door.on{--dye2:color-mix(in srgb,var(--dye) 60%,var(--ink));border-radius:var(--r) var(--r) 0 0;border:2px solid var(--st);border-top:5px solid var(--saffron);border-bottom:0;margin-bottom:-2px;z-index:3;box-shadow:none}
 .has-open .bolt[open]{border:2px solid var(--st)}
 .door.on::before{background:linear-gradient(0deg,var(--dye2),color-mix(in srgb,var(--dye2) 58%,transparent) 46%,transparent 78%)}
-.door.on i{background:var(--madder);color:#fff}.door.on i svg{transform:rotate(180deg)}
+.door.on i{background:var(--madder);color:#22364A}.door.on i svg{transform:rotate(180deg)}
 .has-open .bolt[open]{margin-top:calc(var(--gap)*-1);border-radius:0 0 var(--r) var(--r)}
 /* far down inside an open panel the five names stay on top, small */
-.mini{position:fixed;inset:0 0 auto;z-index:40;display:flex;gap:6px;padding:8px var(--gap);background:var(--ink);box-shadow:0 8px 24px rgba(6,2,18,.5);transform:translateY(-110%);visibility:hidden;transition:transform .25s var(--out),visibility .25s}
+.mini{position:fixed;inset:0 0 auto;z-index:40;display:flex;gap:6px;padding:8px var(--gap);background:var(--ink);box-shadow:0 8px 24px rgba(12,20,29,.5);transform:translateY(-110%);visibility:hidden;transition:transform .25s var(--out),visibility .25s}
 .deep .mini{transform:none;visibility:visible}
 .mini button{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;height:44px;border-radius:var(--r2);font-weight:800;font-size:1.06rem;background:color-mix(in srgb,var(--cotton) 10%,transparent);transition:background-color .2s}
 .mini button.on{background:var(--dye);box-shadow:inset 0 -4px 0 var(--saffron)}
@@ -113,7 +114,7 @@ main{--st:color-mix(in srgb,var(--cotton) 64%,transparent)}
 [hidden]{display:none!important}
 .top{display:flex;align-items:center;gap:16px 28px;margin-bottom:clamp(14px,1.8vw,24px)}
 .top .big{font-size:clamp(1.8rem,3.4vw,3.4rem)}.top .next{margin-inline-start:auto}
-@media (hover:hover) and (pointer:fine){#again:hover{background:var(--madder);color:#fff}}
+@media (hover:hover) and (pointer:fine){#again:hover{background:var(--madder);color:#22364A}}
 .lede{font-weight:600;font-size:clamp(1.08rem,1rem + .4vw,1.35rem);line-height:1.42;max-width:62ch;margin-bottom:clamp(14px,1.8vw,24px);text-wrap:pretty}
 /* one tab system for every part: a dark tray, the chosen tab is the light one */
 .bolt{--st:color-mix(in srgb,var(--cotton) 64%,transparent);--tint:color-mix(in srgb,var(--cotton) 9%,transparent)}
@@ -135,7 +136,7 @@ main{--st:color-mix(in srgb,var(--cotton) 64%,transparent)}
 
 h2{font:800 clamp(3.7rem,11.4vw,11.2rem)/.84 var(--display);letter-spacing:-.045em}
 .say{display:flex;align-items:flex-end;justify-content:space-between;gap:26px 40px;width:100%;flex-wrap:wrap}
-.say p{font-weight:600;font-size:clamp(1.12rem,1rem + .7vw,1.6rem);line-height:1.28;max-width:27ch;text-wrap:balance;text-shadow:0 1px 14px rgba(10,4,26,.6)}
+.say p{font-weight:600;font-size:clamp(1.12rem,1rem + .7vw,1.6rem);line-height:1.28;max-width:27ch;text-wrap:balance;text-shadow:0 1px 14px rgba(12,20,29,.6)}
 .say div{display:flex;flex-direction:column;gap:18px}
 .open,.ib{display:grid;place-items:center;flex:none;width:58px;height:58px;border-radius:6px;background:var(--cotton);color:var(--ink);transition:transform .16s var(--out),background-color .2s,color .2s}
 .ib svg{width:22px;height:22px}.ib:active{transform:scale(.97)}
@@ -147,12 +148,12 @@ h2{font:800 clamp(3.7rem,11.4vw,11.2rem)/.84 var(--display);letter-spacing:-.045
 .cap b{transition:color .2s}
 @media (hover:hover) and (pointer:fine){
   .bolt>summary:hover .bg{transform:scale(1.035)}
-  .bolt>summary:hover .open{background:var(--madder);color:#fff}
+  .bolt>summary:hover .open{background:var(--madder);color:#22364A}
   .bolt:not([open])>summary:hover .open svg{transform:translateY(4px)}
   .hv:hover img,figure:hover .hv img,li:hover>.hv img{transform:scale(1.045)}
   figure:hover .cap b,li:hover .cap b{color:var(--saffron)}
   .who:hover img{transform:rotate(-1deg) scale(1.03)}
-  .ib:hover{background:var(--madder);color:#fff}
+  .ib:hover{background:var(--madder);color:#22364A}
 }
 .in{position:relative;padding:calc(var(--air)*.9) max(var(--gut),calc((100% - 1480px)/2)) var(--air)}
 @supports (interpolate-size:allow-keywords){
@@ -165,8 +166,8 @@ h2{font:800 clamp(3.7rem,11.4vw,11.2rem)/.84 var(--display);letter-spacing:-.045
 .reel{display:flex;gap:clamp(12px,1.6vw,26px);overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin-inline-end:calc(var(--gut)*-1);padding-inline-end:var(--gut);scroll-padding-inline:0}
 .reel::-webkit-scrollbar{display:none}
 .reel>*{flex:none;scroll-snap-align:start}
-.rw{position:relative;--rh:clamp(170px,calc(var(--fit) - 330px),480px)}
-.tri{position:absolute;top:calc(var(--rh)/2);width:52px;height:68px;margin-top:-34px;display:grid;place-items:center;border-radius:6px;background:var(--cotton);color:var(--ink);box-shadow:0 6px 20px rgba(6,2,18,.4);z-index:2;transition:transform .16s var(--out),background-color .2s,opacity .2s}
+.rw{position:relative;--rh:clamp(146px,calc(var(--fit) - 358px),480px)}
+.tri{position:absolute;top:calc(var(--rh)/2);width:52px;height:68px;margin-top:-34px;display:grid;place-items:center;border-radius:6px;background:var(--cotton);color:var(--ink);box-shadow:0 6px 20px rgba(12,20,29,.4);z-index:2;transition:transform .16s var(--out),background-color .2s,opacity .2s}
 .tri svg{width:20px;height:20px}
 .tri.p{right:10px}.tri.n{left:calc(10px - var(--gut))}
 .album .nav .nx{color:var(--cotton)}
@@ -175,7 +176,7 @@ h2{font:800 clamp(3.7rem,11.4vw,11.2rem)/.84 var(--display);letter-spacing:-.045
 .btn,.nav button{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 18px;border-radius:6px;background:color-mix(in srgb,var(--cotton) 15%,transparent);font-weight:800;line-height:1;white-space:nowrap;transition:transform .16s var(--out),background-color .2s,color .2s}
 .btn:active,.nav button:active,.copy:active{transform:scale(.97)}
 .btn svg,.nav svg{width:21px;height:21px}
-@media (hover:hover) and (pointer:fine){.btn:hover,.nav button:hover{background:var(--cotton);color:var(--ink)}.tri:not([disabled]):hover{background:var(--madder);color:#fff}}
+@media (hover:hover) and (pointer:fine){.btn:hover,.nav button:hover{background:var(--cotton);color:var(--ink)}.tri:not([disabled]):hover{background:var(--madder);color:#22364A}}
 .cap{font-weight:600;line-height:1.3;padding-top:12px}
 .cap b{font-weight:800;font-size:1.22em;display:block}
 [data-zoom]{cursor:zoom-in}
@@ -188,12 +189,12 @@ h2{font:800 clamp(3.7rem,11.4vw,11.2rem)/.84 var(--display);letter-spacing:-.045
 .pin::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:15px;margin-left:-1px;background:var(--ink)}
 .pin[aria-current=true]{background:var(--madder);font-weight:800;font-size:1.25rem;z-index:3}
 .pin[aria-current=true]::after{background:var(--madder)}
-.print{position:absolute;right:clamp(16px,3vw,48px);top:clamp(16px,3vw,44px);width:clamp(220px,27vw,430px);background:var(--cotton);color:var(--ink);padding:10px 10px 18px;box-shadow:0 18px 50px rgba(6,2,18,.55);transform:rotate(-1.4deg);z-index:4}
-.print .ph{position:relative;aspect-ratio:3/2;overflow:hidden;background:#cfc6d4}
+.print{position:absolute;right:clamp(16px,3vw,48px);top:clamp(16px,3vw,44px);width:clamp(220px,27vw,430px);background:var(--cotton);color:var(--ink);padding:10px 10px 18px;box-shadow:0 18px 50px rgba(12,20,29,.55);transform:rotate(-1.4deg);z-index:4}
+.print .ph{position:relative;aspect-ratio:3/2;overflow:hidden;background:#D5D0C6}
 .print .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s}
 .print h3{font:800 clamp(1.5rem,2.4vw,2.5rem)/1 var(--display);letter-spacing:-.02em;margin:15px 8px 6px}
 .print p{margin:0 8px;line-height:1.35}
-.table::after{content:"";position:absolute;inset:auto 0 0;height:210px;background:linear-gradient(transparent,rgba(20,26,85,.92));pointer-events:none;z-index:2}
+.table::after{content:"";position:absolute;inset:auto 0 0;height:210px;background:linear-gradient(transparent,rgba(27,44,61,.92));pointer-events:none;z-index:2}
 .drive{position:absolute;inset-inline:clamp(16px,3vw,48px);bottom:clamp(14px,2.4vw,30px);display:grid;grid-template-columns:minmax(0,1fr);align-items:end;gap:14px 26px;z-index:4;direction:ltr}
 .prof{position:relative;height:88px;grid-column:1;grid-row:1}
 .ax{grid-column:1;grid-row:1;position:relative;height:88px;pointer-events:none;direction:rtl}
@@ -201,7 +202,7 @@ h2{font:800 clamp(3.7rem,11.4vw,11.2rem)/.84 var(--display);letter-spacing:-.045
 .ax b{position:absolute;left:0;bottom:calc(100% + 6px);font-weight:800;font-size:.95rem;background:var(--ink);padding:2px 9px;border-radius:4px}
 #seek{grid-column:1;grid-row:1;align-self:end;width:100%;height:88px;margin:0;appearance:none;-webkit-appearance:none;background:none;cursor:ew-resize;position:relative;z-index:2}
 #seek::-webkit-slider-runnable-track{height:100%;background:none}
-#seek::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:104px;margin-top:-8px;border-radius:8px;background:var(--cotton);border:3px solid var(--ink);box-shadow:0 2px 10px rgba(6,2,18,.6)}
+#seek::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:104px;margin-top:-8px;border-radius:8px;background:var(--cotton);border:3px solid var(--ink);box-shadow:0 2px 10px rgba(12,20,29,.6)}
 #seek::-moz-range-track{height:100%;background:none}
 #seek::-moz-range-thumb{width:10px;height:98px;border-radius:8px;background:var(--cotton);border:3px solid var(--ink)}
 #seek:focus-visible{outline:3px solid var(--saffron);outline-offset:4px}
@@ -218,9 +219,9 @@ h2{font:800 clamp(3.7rem,11.4vw,11.2rem)/.84 var(--display);letter-spacing:-.045
 .screen figcaption p{margin-top:14px;font-size:clamp(1.08rem,1rem + .4vw,1.4rem);line-height:1.42;max-width:34ch}
 .big{font:800 clamp(2rem,4.2vw,4.3rem)/.95 var(--display);letter-spacing:-.03em;text-wrap:balance}
 .screen video{width:100%;aspect-ratio:16/9;background:#000;border-radius:var(--r2)}
-.cinema{position:relative}
+.cinema{position:relative}.cinema[data-yt]{aspect-ratio:16/9;border-radius:var(--r2);overflow:hidden;background:#000}.cinema iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:inherit}.screen figcaption a{color:var(--saffron);font-weight:700}
 .cinema .play{position:absolute;inset:0;width:100%;display:grid;place-items:end end;padding:22px;transition:opacity .3s}
-.cinema .play span{display:grid;place-items:center;width:68px;height:68px;background:var(--madder);color:#fff;border-radius:6px;transition:transform .2s var(--out)}
+.cinema .play span{display:grid;place-items:center;width:68px;height:68px;background:var(--madder);color:#22364A;border-radius:6px;transition:transform .2s var(--out)}
 .cinema .play svg{width:28px;height:28px}
 .cinema.on .play{opacity:0;pointer-events:none}
 .cinema .post{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}.cinema.on .post{display:none}
@@ -241,7 +242,7 @@ h2{font:800 clamp(3.7rem,11.4vw,11.2rem)/.84 var(--display);letter-spacing:-.045
 .stall img{height:var(--rh);width:auto;max-width:86vw;object-fit:cover}
 .stall{max-width:86vw;width:min-content}
 .stall .hv{width:max-content;max-width:86vw}
-.stall h3{font:800 clamp(1.4rem,2.3vw,2.4rem)/1 var(--display);letter-spacing:-.03em;margin-top:12px;text-align:right}
+.stall h3{font:800 clamp(1.4rem,2.3vw,2.4rem)/1 var(--display);letter-spacing:-.03em;margin-top:9px;text-align:right}
 .stall p{font-weight:600;margin-top:5px;line-height:1.35}
 .head{margin:0 0 clamp(16px,2vw,28px)}
 
@@ -273,7 +274,7 @@ h2{font:800 clamp(3.7rem,11.4vw,11.2rem)/.84 var(--display);letter-spacing:-.045
 .globe line{stroke:var(--cotton);stroke-width:1.5;vector-effect:non-scaling-stroke;transition:stroke .2s}
 .globe line.hit{stroke:transparent;stroke-width:20;pointer-events:stroke;cursor:pointer}
 .globe circle,.dot{fill:var(--cotton)}
-.dot{position:absolute;width:11px;height:11px;margin:-5.5px;border-radius:50%;background:var(--cotton);box-shadow:0 0 0 3px rgba(22,15,46,.6);transition:transform .25s var(--out),background-color .2s;cursor:pointer}
+.dot{position:absolute;width:11px;height:11px;margin:-5.5px;border-radius:50%;background:var(--cotton);box-shadow:0 0 0 3px rgba(34,54,74,.6);transition:transform .25s var(--out),background-color .2s;cursor:pointer}
 .dot::before{content:"";position:absolute;inset:-10px;border-radius:50%}
 .dot.on{transform:scale(1.7);background:var(--saffron)}
 .land{position:absolute;transform:translate(-50%,-50%);padding:7px 12px 8px;border-radius:5px;background:var(--ink);font-weight:800;font-size:clamp(.92rem,1.18vw,1.2rem);line-height:1;white-space:nowrap;transition:background-color .2s,color .2s,transform .2s var(--out)}
@@ -281,18 +282,18 @@ h2{font:800 clamp(3.7rem,11.4vw,11.2rem)/.84 var(--display);letter-spacing:-.045
 .land.on{background:var(--saffron);color:var(--ink);transform:translate(-50%,-50%) scale(1.1);z-index:4}
 .land:active{transform:translate(-50%,-50%) scale(.97)}
 .home{position:absolute;transform:translate(0,-50%);font-weight:600;font-size:.95rem;text-shadow:0 1px 8px var(--ink),0 0 3px var(--ink)}
-.peek{position:absolute;left:36%;top:46%;width:27%;z-index:5;pointer-events:none;background:var(--cotton);color:var(--ink);padding:9px 9px 14px;box-shadow:0 18px 50px rgba(6,2,18,.6);transform:rotate(-1.2deg);transition:opacity .22s,transform .45s var(--out)}
+.peek{position:absolute;left:36%;top:46%;width:27%;z-index:5;pointer-events:none;background:var(--cotton);color:var(--ink);padding:9px 9px 14px;box-shadow:0 18px 50px rgba(12,20,29,.6);transform:rotate(-1.2deg);transition:opacity .22s,transform .45s var(--out)}
 .peek.off{opacity:0;transform:rotate(1deg) scale(.96)}
 .atlas.wide{max-width:none;display:grid;grid-template-columns:calc((var(--fit) - 56px)*1.817) minmax(0,1fr);gap:clamp(16px,2.4vw,44px);align-items:center}
 .atlas.wide.busy .peek{visibility:hidden}
-.atlas.wide .peek,.atlas.wide .peek.off{position:relative;left:auto;top:auto;width:auto;max-width:460px;margin-inline:auto;opacity:1;transform:rotate(-1.2deg);box-shadow:0 14px 40px rgba(6,2,18,.5)}
-.peek div{aspect-ratio:3/2;overflow:hidden;background:#2a2148}
+.atlas.wide .peek,.atlas.wide .peek.off{position:relative;left:auto;top:auto;width:auto;max-width:460px;margin-inline:auto;opacity:1;transform:rotate(-1.2deg);box-shadow:0 14px 40px rgba(12,20,29,.5)}
+.peek div{aspect-ratio:3/2;overflow:hidden;background:#2B4259}
 .peek div img,.album .big-ph img{width:100%;height:100%;object-fit:cover}
 .peek b{display:block;font-weight:800;font-size:clamp(1.2rem,2vw,1.9rem);line-height:1;margin:12px 6px 4px}
 .peek span{display:block;margin:0 6px;font-weight:600;font-size:1rem;line-height:1.25}
 .album{position:absolute;inset:0;background:var(--ink);border-radius:var(--r2);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);z-index:6;transition:opacity .3s,visibility .3s,transform .5s var(--out);transform-origin:var(--ox,50%) var(--oy,50%)}
 .album.off{opacity:0;visibility:hidden;transform:scale(.94)}
-.album .big-ph{position:relative;overflow:hidden;min-height:0;order:2;background:#0e0920}
+.album .big-ph{position:relative;overflow:hidden;min-height:0;order:2;background:#142230}
 .album .big-ph img{position:absolute;inset:0;transition:opacity .35s}
 .album .big-ph.tall img{object-position:50% 74%}
 .album .side{display:flex;flex-direction:column;justify-content:flex-start;gap:34px;padding:clamp(18px,2.4vw,38px);min-height:0}
@@ -304,7 +305,7 @@ h2{font:800 clamp(3.7rem,11.4vw,11.2rem)/.84 var(--display);letter-spacing:-.045
 .thumbs img{width:100%;height:100%;object-fit:cover}
 @media (hover:hover) and (pointer:fine){.thumbs button:hover{opacity:1;transform:translateY(-2px)}}
 .album .nav{flex-wrap:wrap}
-.album .back{background:var(--madder);color:#fff}
+.album .back{background:var(--madder);color:#22364A}
 .chips{display:none}
 
 /* ---------- partners: the same rows as the page itself */
@@ -322,20 +323,21 @@ h2{font:800 clamp(3.7rem,11.4vw,11.2rem)/.84 var(--display);letter-spacing:-.045
 .mail{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;font-weight:800;font-size:clamp(1.15rem,2.1vw,2rem)}
 .mail bdi{overflow-wrap:anywhere}
 .by{margin-top:12px;font-size:.92rem;font-weight:600;opacity:.8}
-.copy{background:#D62A44;color:#fff;font-weight:800;font-size:1.12rem;padding:17px 24px;border-radius:6px;transition:transform .16s var(--out),background-color .2s}
-@media (hover:hover) and (pointer:fine){.copy:hover{background:#c9223c}}
+.copy{background:#D3F04A;color:#22364A;font-weight:800;font-size:1.12rem;padding:17px 24px;border-radius:6px;transition:transform .16s var(--out),background-color .2s}
+@media (hover:hover) and (pointer:fine){.copy:hover{background:#BFDB3A}}
 
 /* ---------- where it started */
-.kid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,70px);padding:var(--air) var(--gut);background:#221848;border-radius:var(--r);overflow:clip}
+.kid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,70px);padding:var(--air) var(--gut);background:#1B2C3D;border-radius:var(--r);overflow:clip}
 .kid img{width:100%;height:auto}
 .kid p{font:800 clamp(2rem,4.6vw,4.6rem)/.95 var(--display);letter-spacing:-.035em;text-wrap:balance}
 .kid p small{display:block;font-weight:600;font-size:max(1.2rem,.4em);letter-spacing:0;margin-top:.5em}
 
 footer{position:relative;padding:34px var(--gut);font-size:1rem}
+footer .mark{display:block;height:clamp(46px,5vw,66px);width:auto;margin-bottom:20px}
 footer summary{cursor:pointer;font-weight:600}
 footer ul{margin-top:16px;display:grid;gap:6px;opacity:.86}
 dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh}
-dialog::backdrop{background:rgba(14,9,32,.93)}
+dialog::backdrop{background:rgba(16,26,37,.93)}
 dialog img{max-width:96vw;max-height:88vh;margin:auto}
 dialog p{color:var(--cotton);font-weight:600;text-align:center;padding-top:12px}
 
@@ -344,7 +346,7 @@ dialog p{color:var(--cotton);font-weight:600;text-align:center;padding-top:12px}
   .table{--cw:clamp(250px,27vw,430px);display:grid;grid-template-columns:minmax(0,1fr) var(--cw);background:none;gap:clamp(12px,1.4vw,22px);overflow:visible;height:clamp(300px,min(calc(var(--fit) + 36px),calc((100vw - var(--cw) - var(--air)*2 - 22px)*.66)),700px);min-height:0}
   .stage{position:relative;inset:auto;overflow:hidden;grid-column:1;grid-row:1}
   #road .in{padding-inline:var(--air)}
-  .stage::after{content:"";position:absolute;inset:auto 0 0;height:150px;background:linear-gradient(transparent,#281B34);pointer-events:none;z-index:2}
+  .stage::after{content:"";position:absolute;inset:auto 0 0;height:150px;background:linear-gradient(transparent,#1B2C3D);pointer-events:none;z-index:2}
   .table::after{display:none}
   .print{position:relative;right:auto;top:auto;width:auto;transform:none;box-shadow:none;border-radius:var(--r2);grid-column:2;grid-row:1;align-self:stretch;display:flex;flex-direction:column;padding:10px 10px 22px}
   .print .ph{border-radius:8px;flex:1;aspect-ratio:auto;min-height:0}
@@ -356,7 +358,7 @@ dialog p{color:var(--cotton);font-weight:600;text-align:center;padding-top:12px}
   h1 svg{width:1.5em;height:.42em}
   .gate>.pic{object-position:46% 60%}
   .who{grid-template-columns:auto minmax(0,1fr)}.hey{grid-column:1/-1;align-items:flex-start}
-  .gate .at{top:auto;bottom:8px;font-size:.92rem}
+  .gate .at{top:auto;bottom:8px;font-size:.92rem}.gate .mark{left:14px;top:12px}.gate .mark img{width:128px}
   .doors{grid-template-columns:minmax(0,1fr)}.door{height:clamp(50px,7.6vh,66px);align-items:center;padding:0 16px 0 10px;border-radius:var(--r2)}.door::before{background:linear-gradient(270deg,color-mix(in srgb,var(--dye) 92%,transparent),color-mix(in srgb,var(--dye) 50%,transparent) 55%,transparent)}.door small{display:none}.door b{font-size:1.7rem}.door .at{display:none}.door i{width:40px;height:40px}
   .door.on{border-radius:var(--r2);box-shadow:none}.door.on::before{background:var(--dye)}.door.on img{display:none}
   .doors{display:contents}.lead{order:-1}.door{order:calc(var(--o)*2)}.bolt{order:calc(var(--o)*2 + 1)}main>.band,main>.kid{order:99}main>.band{order:98;gap:4px}
@@ -389,7 +391,7 @@ dialog p{color:var(--cotton);font-weight:600;text-align:center;padding-top:12px}
   .tabs[data-g=join] button{padding:0 5px;font-size:.86rem;flex:1 1 auto;justify-content:center}
   .tri{display:none}
   p,dd,li,figcaption{text-wrap:pretty}h2,h3,.big,.talk p{text-wrap:balance}
-  .row>figure .at{inset:auto 0 0 0;padding:26px 12px 8px;background:linear-gradient(transparent,rgba(14,9,32,.8));text-shadow:0 1px 3px #0e0920}
+  .row>figure .at{inset:auto 0 0 0;padding:26px 12px 8px;background:linear-gradient(transparent,rgba(16,26,37,.8));text-shadow:0 1px 3px #142230}
   .album{grid-template-columns:minmax(0,1fr);grid-template-rows:56vw auto}.album .big-ph{order:-1}.album .side{justify-content:flex-start;gap:22px}
 
 }
@@ -417,24 +419,25 @@ dialog p{color:var(--cotton);font-weight:600;text-align:center;padding-top:12px}
 </svg>
 
 <header class="gate">
-  <img class="pic" src="img/cover.jpg" width="2200" height="1466" alt="רוכב על דרך עפר ברמה הגבוהה של בוליביה, מול שרשרת הרים סגולה" fetchpriority="high">
+  <img class="pic" src="img/cover.jpg" width="1920" height="1279" alt="רוכב על דרך עפר ברמה הגבוהה של בוליביה, מול שרשרת הרים סגולה" fetchpriority="high">
+  <a class="mark" href="https://www.youtube.com/@dirtysideupadv" target="_blank" rel="noopener"><img src="img/logo.svg" alt="Dirty Side Up, הערוץ שלי ביוטיוב"></a>
   <p class="at"><bdi>Ruta de las Lagunas</bdi>, בוליביה<br>יוני 2019, על <bdi>BMW F800GS</bdi></p>
   <div class="gate-in">
     <h1><span>יוון</span><svg viewBox="0 0 184 100" role="img" aria-label="אל"><path class="mk" pathLength="1" stroke-width="15" d="M176 55C140 41 104 61 66 49 46 43 28 47 12 51"/><path class="mk" pathLength="1" stroke-width="15" d="M47 16C35 30 23 41 10 51 24 60 38 71 50 86"/></svg><span>מונגוליה</span></h1>
     <div class="who">
-      <img src="img/portrait.jpg" width="880" height="1319" alt="תמונת פרופיל">
+      <img src="img/portrait.jpg" width="294" height="440" alt="תמונת פרופיל">
       <p><b>היי! אני דניאל וקנין.</b>במאי 2027 אני יוצא על אופנוע לדרך המשי ובשביל זה אני צריך ספונסרשיפ. ריכזתי כאן את כל הסיבות לתת <span class="nb">לי תמיכה 🙃:</span></p>
     </div>
   </div>
 </header>
 
 <main>
-<details class="bolt" id="road" data-title="המסלול" style="--dye:#7A4A2E;--at:50% 62%">
-  <summary><img class="bg" src="img/pamir.jpg" width="1920" height="1280" alt=""><span class="at">מעבר אק־באיטל, טג׳יקיסטן</span>
+<details class="bolt" id="road" data-title="המסלול" style="--dye:#2B4259;--at:50% 62%">
+  <summary><img class="bg" src="img/pamir.jpg" width="960" height="640" alt=""><span class="at">מעבר אק־באיטל, טג׳יקיסטן</span>
     <span class="say"><div><h2>הדרך</h2><p>הרי הקווקז, מדבריות, הפמיר והערבה של מונגוליה.</p></div><span class="open" aria-hidden="true"><svg><use href="#dn"/></svg></span></span></summary>
   <div class="in">
     <div class="table" id="table">
-      <div class="stage" id="stage"><img class="flat" src="img/route.jpg" width="4096" height="1715" alt="מפת תבליט מיוון עד אולן בטור עם קו המסלול המתוכנן" loading="lazy"></div>
+      <div class="stage" id="stage"><img class="flat" src="img/route.jpg" width="2560" height="1072" alt="מפת תבליט מיוון עד אולן בטור עם קו המסלול המתוכנן" loading="lazy"></div>
       <div class="print"><div class="ph"><img id="pimg" src="img/meteora.jpg" alt="" loading="lazy"></div><h3 id="pname">מטאורה, יוון</h3><p id="ptext">מנזרים על ראשי סלעים. ההתחלה.</p></div>
       <div class="drive">
         <div class="prof" id="prof"></div><div class="ax" aria-hidden="true"><span style="bottom:70.8%">4,000 מ׳</span><span style="bottom:35.4%">2,000 מ׳</span></div>
@@ -444,8 +447,8 @@ dialog p{color:var(--cotton);font-weight:600;text-align:center;padding-top:12px}
     </div>
   </div>
 </details>
-<details class="bolt" id="me" data-title="אני דניאל וקנין, בן 34 מבית אורן." style="--dye:#0D4A50;--at:76% 34%">
-  <summary><img class="bg" src="img/mebg.jpg" width="2200" height="1238" alt=""><span class="at">האלפים, ספטמבר 2023</span>
+<details class="bolt" id="me" data-title="אני דניאל וקנין, בן 34 מבית אורן." style="--dye:#2B4259;--at:76% 34%">
+  <summary><img class="bg" src="img/mebg.jpg" width="1280" height="720" alt=""><span class="at">האלפים, ספטמבר 2023</span>
     <span class="say"><div><h2>עליי</h2><p>מי זה בכלל, ולמה דווקא אופנוע.</p></div><span class="open" aria-hidden="true"><svg><use href="#dn"/></svg></span></span></summary>
   <div class="in">
     <div class="me">
@@ -457,43 +460,43 @@ dialog p{color:var(--cotton);font-weight:600;text-align:center;padding-top:12px}
     </div>
   </div>
 </details>
-<details class="bolt" id="films" data-title="מצלם, עורך." style="--dye:#8E1734;--at:50% 60%">
+<details class="bolt" id="films" data-title="מצלם, עורך." style="--dye:#2B4259;--at:50% 60%">
   <summary><video class="bg" id="loop" src="v/ride.mp4" poster="img/ride.jpg" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video><span class="at">מתוך הסרט על יעל קדשאי</span>
     <span class="say"><div><h2>הצלם</h2><p>אני מצלם, עורך ומנהל סושיאל לפרנסתי.</p></div><span class="open" aria-hidden="true"><svg><use href="#dn"/></svg></span></span></summary>
   <div class="in">
     <div class="films">
-      <div class="tabs" role="tablist" data-g="film" aria-label="הסרטים"><button role="tab" aria-selected="false" data-p="europe" disabled><span>אירופה<span class="yr">, 2023</span></span> <small>בקרוב</small></button><button role="tab" aria-selected="true" data-p="yael">יעל קדשאי <small>1:49</small></button><button role="tab" aria-selected="false" data-p="india"><span>הודו<span class="yr">, 2022</span></span> <small>12:08</small></button><button role="tab" aria-selected="false" data-p="write">כתבות <small>25</small></button></div>
-      <div class="screen"><figure class="pane" data-g="film" data-p="yael"><div class="cinema" data-film="yael"><video playsinline preload="none" poster="img/yael.jpg"></video><img class="post" src="img/yael.jpg" width="1600" height="900" alt=""><button class="play" aria-label="לנגן את הסרט על יעל קדשאי"><span><svg aria-hidden="true"><use href="#tr"/></svg></span></button></div><figcaption><b>יעל קדשאי בדרך לדקאר</b><span class="len">1:49 דקות</span><p>הישראלית הראשונה שרכבה בראלי דקאר. צילמתי וערכתי את הסרט לפני שיצאה למרוץ.</p></figcaption></figure><figure class="pane" data-g="film" data-p="india" hidden><div class="cinema" data-film="india"><video playsinline preload="none" poster="img/india.jpg"></video><img class="post" src="img/india.jpg" width="1280" height="720" alt=""><button class="play" aria-label="לנגן את הסרט מהודו"><span><svg aria-hidden="true"><use href="#tr"/></svg></span></button></div><figcaption><b>הודו, 2022</b><span class="len">12:08 דקות</span><p>מסע רכיבה שעשיתי על רויאל אנפילד בהימלאיה, עד עמק ספיטי.</p></figcaption></figure><div class="pane desk" data-g="film" data-p="write" hidden><div><p class="lede">כמה שנים כתבתי למגזין מוטו. זה התחיל ביומן מסע מדרום אמריקה. מאז זה גדל להרבה יותר.</p>
+      <div class="tabs" role="tablist" data-g="film" aria-label="הסרטים"><button role="tab" aria-selected="true" data-p="europe"><span>אירופה<span class="yr">, 2023</span></span> <small>10:56</small></button><button role="tab" aria-selected="false" data-p="yael">יעל קדשאי <small>1:49</small></button><button role="tab" aria-selected="false" data-p="india"><span>הודו<span class="yr">, 2022</span></span> <small>12:08</small></button><button role="tab" aria-selected="false" data-p="write">כתבות <small>25</small></button></div>
+      <div class="screen"><figure class="pane" data-g="film" data-p="europe"><div class="cinema" data-yt="n8TO9ZYIRy0"><img class="post" src="img/europe.jpg" width="1280" height="720" alt="עומד ליד הונדה CBR1000F עם יד בגבס ומפתח ביד. על התמונה כתוב: שברתי יד, אז קניתי אופנוע" loading="lazy"><button class="play" aria-label="לנגן את פרק 1 מאירופה"><span><svg aria-hidden="true"><use href="#tr"/></svg></span></button></div><figcaption><b>שברתי יד, אז קניתי אופנוע</b><span class="len">10:56 דקות</span><p>פרק 1 מתוך 6. אירופה עם אוהל ואופנוע אספנות, בערוץ שלי <a href="https://youtu.be/n8TO9ZYIRy0" target="_blank" rel="noopener"><bdi>Dirty Side Up</bdi></a>.</p></figcaption></figure><figure class="pane" data-g="film" data-p="yael" hidden><div class="cinema" data-film="yael"><video playsinline preload="none" poster="img/yael.jpg"></video><img class="post" src="img/yael.jpg" width="1600" height="900" alt="" loading="lazy"><button class="play" aria-label="לנגן את הסרט על יעל קדשאי"><span><svg aria-hidden="true"><use href="#tr"/></svg></span></button></div><figcaption><b>יעל קדשאי בדרך לדקאר</b><span class="len">1:49 דקות</span><p>הישראלית הראשונה שרכבה בראלי דקאר. צילמתי וערכתי את הסרט לפני שיצאה למרוץ.</p></figcaption></figure><figure class="pane" data-g="film" data-p="india" hidden><div class="cinema" data-film="india"><video playsinline preload="none" poster="img/india.jpg"></video><img class="post" src="img/india.jpg" width="1280" height="720" alt="" loading="lazy"><button class="play" aria-label="לנגן את הסרט מהודו"><span><svg aria-hidden="true"><use href="#tr"/></svg></span></button></div><figcaption><b>הודו, 2022</b><span class="len">12:08 דקות</span><p>מסע רכיבה שעשיתי על רויאל אנפילד בהימלאיה, עד עמק ספיטי.</p></figcaption></figure><div class="pane desk" data-g="film" data-p="write" hidden><div><p class="lede">כמה שנים כתבתי למגזין מוטו. זה התחיל ביומן מסע מדרום אמריקה. מאז זה גדל להרבה יותר.</p>
       <div class="cats" role="tablist" id="tabs"></div>
       <ul id="list"></ul><p class="by">צילום: מגזין מוטו</p></div><div class="now" id="now"></div></div></div>
     </div>
   </div>
 </details>
-<details class="bolt" id="world" data-title="16 ארצות על אופנוע" style="--dye:#3A2A7A;--at:50% 55%">
-  <summary><img class="bg" src="img/peru60.jpg" width="2200" height="1650" alt=""><span class="at">פרו, יולי 2019</span>
+<details class="bolt" id="world" data-title="16 ארצות על אופנוע" style="--dye:#2B4259;--at:50% 55%">
+  <summary><img class="bg" src="img/peru60.jpg" width="960" height="720" alt=""><span class="at">פרו, יולי 2019</span>
     <span class="say"><div><h2>סביב העולם</h2><p>16 ארצות. מאופנוע של 110 סמ״ק ועד 1,000.</p></div><span class="open" aria-hidden="true"><svg><use href="#dn"/></svg></span></span></summary>
   <div class="in">
     <div class="tabs" role="tablist" data-g="world" aria-label="סביב העולם"><button role="tab" aria-selected="true" data-p="map">המפה</button><button role="tab" aria-selected="false" data-p="bikes">האופנועים</button><button role="tab" aria-selected="false" data-p="hands">ידיים שחורות</button></div>
     <div class="pane" data-g="world" data-p="map"><div class="atlas" id="atlas">
-      <div class="globe" id="globe"><img src="img/world.jpg" width="3000" height="1651" alt="מפת עולם בתבליט. 16 הארצות שרכבתי בהן צבועות באדום" loading="lazy"></div>
+      <div class="globe" id="globe"><img src="img/world.jpg" width="2400" height="1321" alt="מפת עולם בתבליט. 16 הארצות שרכבתי בהן צבועות באדום" loading="lazy"></div>
       <div class="chips" id="chips"></div>
       <div class="album off" id="album" aria-live="polite"><div class="side"><div><h3></h3><p></p><div class="thumbs"></div></div><div class="nav"><button class="ib back" aria-label="חזרה למפה"><svg aria-hidden="true"><use href="#x"/></svg></button><button class="ib nx" aria-label="לארץ הבאה"><svg aria-hidden="true"><use href="#tl"/></svg></button></div></div><div class="big-ph"></div></div>
     </div>
     </div><div class="pane" data-g="world" data-p="bikes" hidden><p class="lede">לאורך השנים היו לי אופנועים מכל הסוגים, מסינגל 2 פעימות ועד לליטר 4 בשורה.</p>
-    <div class="rw"><div class="reel" id="bikes" tabindex="0" aria-label="האופנועים שרכבתי עליהם"><figure class="stall"><div class="hv"><img data-zoom src="img/salt.jpg" width="2200" height="1650" alt="עומד על האופנוע במדבר המלח ומרים קסדה" loading="lazy"></div><h3><bdi>BMW F800GS</bdi></h3><p>סלאר דה אויוני, בוליביה, יוני 2019</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/win.jpg" width="1080" height="1080" alt="רוכב בתוך ג׳ונגל ירוק" loading="lazy"></div><h3><bdi>Honda Win 110</bdi></h3><p>וייטנאם, 2016</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/iseran.jpg" width="1300" height="975" alt="הונדה CBR1000F עמוסה לתיקים מול הרי האלפים" loading="lazy"></div><h3><bdi>Honda CBR1000F</bdi></h3><p>קול דה ל׳איזראן, צרפת, ספטמבר 2023</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/ktm.jpg" width="487" height="576" alt="מטפס במדרגת סלע על KTM" loading="lazy"></div><h3><bdi>KTM 250 2T</bdi></h3><p>הכרמל, 2025</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/transalp.jpg" width="576" height="1024" alt="רוכב על כביש צר במדבר" loading="lazy"></div><h3><bdi>Honda Transalp 700</bdi></h3><p>כביש 10, 2026</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/husky.jpg" width="1300" height="975" alt="הוסקוורנה 701 לבנה בשדה ירוק" loading="lazy"></div><h3><bdi>Husqvarna 701</bdi></h3><p>הכרמל, 2024</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/stelvio.jpg" width="1096" height="823" alt="ימאהה XJ600 עם קסדה על הכידון מול פיתולי הסטלביו" loading="lazy"></div><h3><bdi>Yamaha XJ600</bdi></h3><p>מעבר סטלביו, איטליה, ספטמבר 2021</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/enfield500.jpg" width="1300" height="731" alt="רוכב מתרחק על כביש ישר בין הרים" loading="lazy"></div><h3><bdi>Royal Enfield 500</bdi></h3><p>ההימלאיה, הודו, 2022</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/enfield350.jpg" width="1080" height="1079" alt="על רויאל אנפילד ליד שלט צהוב ודגלי תפילה" loading="lazy"></div><h3><bdi>Royal Enfield 350</bdi></h3><p>קרדונג לה, לדאק, הודו</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/wr.jpg" width="1440" height="1440" alt="מרים גלגל על ימאהה WR250R" loading="lazy"></div><h3><bdi>Yamaha WR250R</bdi></h3><p>תל חדיד, 2021. צילום: אריק רוזנבלום</p></figure></div><button class="tri p" data-d="1" aria-label="האופנוע הקודם"><svg aria-hidden="true"><use href="#tr"/></svg></button><button class="tri n" data-d="-1" aria-label="האופנוע הבא"><svg aria-hidden="true"><use href="#tl"/></svg></button></div>
+    <div class="rw"><div class="reel" id="bikes" tabindex="0" aria-label="האופנועים שרכבתי עליהם"><figure class="stall"><div class="hv"><img data-zoom src="img/salt.jpg" width="1500" height="1125" alt="עומד על האופנוע במדבר המלח ומרים קסדה" loading="lazy"></div><h3><bdi>BMW F800GS</bdi></h3><p>סלאר דה אויוני, בוליביה, יוני 2019</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/win.jpg" width="1080" height="1080" alt="רוכב בתוך ג׳ונגל ירוק" loading="lazy"></div><h3><bdi>Honda Win 110</bdi></h3><p>וייטנאם, 2016</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/iseran.jpg" width="1300" height="975" alt="הונדה CBR1000F עמוסה לתיקים מול הרי האלפים" loading="lazy"></div><h3><bdi>Honda CBR1000F</bdi></h3><p>קול דה ל׳איזראן, צרפת, ספטמבר 2023</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/ktm.jpg" width="487" height="576" alt="מטפס במדרגת סלע על KTM" loading="lazy"></div><h3><bdi>KTM 250 2T</bdi></h3><p>הכרמל, 2025</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/transalp.jpg" width="576" height="1024" alt="רוכב על כביש צר במדבר" loading="lazy"></div><h3><bdi>Honda Transalp 700</bdi></h3><p>כביש 10, 2026</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/husky.jpg" width="1300" height="975" alt="הוסקוורנה 701 לבנה בשדה ירוק" loading="lazy"></div><h3><bdi>Husqvarna 701</bdi></h3><p>הכרמל, 2024</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/stelvio.jpg" width="1096" height="823" alt="ימאהה XJ600 עם קסדה על הכידון מול פיתולי הסטלביו" loading="lazy"></div><h3><bdi>Yamaha XJ600</bdi></h3><p>מעבר סטלביו, איטליה, ספטמבר 2021</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/enfield500.jpg" width="1300" height="731" alt="רוכב מתרחק על כביש ישר בין הרים" loading="lazy"></div><h3><bdi>Royal Enfield 500</bdi></h3><p>ההימלאיה, הודו, 2022</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/enfield350.jpg" width="1080" height="1079" alt="על רויאל אנפילד ליד שלט צהוב ודגלי תפילה" loading="lazy"></div><h3><bdi>Royal Enfield 350</bdi></h3><p>קרדונג לה, לדאק, הודו</p></figure><figure class="stall"><div class="hv"><img data-zoom src="img/wr.jpg" width="1440" height="1440" alt="מרים גלגל על ימאהה WR250R" loading="lazy"></div><h3><bdi>Yamaha WR250R</bdi></h3><p>תל חדיד, 2021. צילום: אריק רוזנבלום</p></figure></div><button class="tri p" data-d="1" aria-label="האופנוע הקודם"><svg aria-hidden="true"><use href="#tr"/></svg></button><button class="tri n" data-d="-1" aria-label="האופנוע הבא"><svg aria-hidden="true"><use href="#tl"/></svg></button></div>
     </div><div class="pane" data-g="world" data-p="hands" hidden><div class="tools"><p class="lede">אני מבין במכונאות ומתקן לבד. כבר יצא לי לאלתר פתרון בצד הדרך, כשלא היה איך לתקן כמו שצריך. לכן אני לא חושש ממקומות נידחים.</p>
     <ul><li><div class="hv"><img data-zoom src="img/mech.jpg" width="997" height="1329" alt="מתקן את תחתית המנוע על המדרכה" loading="lazy" style="object-position:50% 12%"></div><p class="cap"><b>תיקון על המדרכה</b>ימאהה XJ600, יולי 2021</p></li><li><div class="hv"><img data-zoom src="img/work.jpg" width="1300" height="730" alt="מחליף שמן" loading="lazy"></div><p class="cap"><b>החלפת שמן באמצע הדרך</b>הונדה CBR1000F, ספרד, אוגוסט 2023</p></li><li><div class="hv"><img data-zoom src="img/puncture.jpg" width="1024" height="768" alt="מחליפים גלגל בצד דרך עפר" loading="lazy"></div><p class="cap"><b>פנצ׳ר של מקומי, עצרתי לעזור</b>בוליביה, 2019</p></li></ul></div></div>
   </div>
 </details>
-<details class="bolt" id="join" data-title="מה אני צריך, ומה יוצא לכם מזה" style="--dye:#7A1F3C;--at:50% 60%">
-  <summary><img class="bg" src="img/tent.jpg" width="2200" height="1650" alt=""><span class="at">גשר מיו, צרפת, אוגוסט 2023</span>
+<details class="bolt" id="join" data-title="מה אני צריך, ומה יוצא לכם מזה" style="--dye:#2B4259;--at:50% 60%">
+  <summary><img class="bg" src="img/tent.jpg" width="960" height="720" alt=""><span class="at">גשר מיו, צרפת, אוגוסט 2023</span>
     <span class="say"><div><h2>השותפים</h2><p>מה אני צריך, ומה יוצא לכם מזה.</p></div><span class="open" aria-hidden="true"><svg><use href="#dn"/></svg></span></span></summary>
   <div class="in">
     <div class="tabs" role="tablist" data-g="join" aria-label="מה אני מחפש"><button role="tab" aria-selected="true" data-p="r1">ציוד רכיבה</button><button role="tab" aria-selected="false" data-p="r2">ציוד לאופנוע</button><button role="tab" aria-selected="false" data-p="r3">אופנוע</button><button role="tab" aria-selected="false" data-p="r4">ציוד צילום</button></div>
     <ul class="rows">
-      <li class="row pane" data-g="join" data-p="r1" style="--at:50% 45%"><div><h3>ציוד רכיבה</h3><dl><div><dt>אני מקבל</dt><dd><b>קסדה, מעיל, מכנסיים, כפפות ומגפיים.</b>אני יודע בדיוק מה נוח לי ומה מחזיק. מה שאבחר, אני בטוח שאוהב.</dd></div><div><dt>אתם מקבלים</dt><dd>מבחן ציוד כתוב ומצולם, ממי שכבר כתב כאלה. מדבר לוהט ושלג, באותו מסע ובאותו מעיל.</dd></div></dl></div><figure><img src="img/river.jpg" width="1600" height="900" alt="חוצה נחל על האופנוע" loading="lazy"><span class="at">חציית נחל, דרום אמריקה, 2019</span></figure></li>
+      <li class="row pane" data-g="join" data-p="r1" style="--at:50% 45%"><div><h3>ציוד רכיבה</h3><dl><div><dt>אני מקבל</dt><dd><b>קסדה, מעיל, מכנסיים, כפפות ומגפיים.</b>אני יודע בדיוק מה נוח לי ומה מחזיק. מה שאבחר, אני בטוח שאוהב.</dd></div><div><dt>אתם מקבלים</dt><dd>מבחן ציוד כתוב ומצולם, ממי שכבר כתב כאלה. מדבר לוהט ושלג, באותו מסע ובאותו מעיל.</dd></div></dl></div><figure><img src="img/river.jpg" width="1500" height="844" alt="חוצה נחל על האופנוע" loading="lazy"><span class="at">חציית נחל, דרום אמריקה, 2019</span></figure></li>
       <li class="row pane" data-g="join" data-p="r2" hidden style="--at:30% 50%"><div><h3>ציוד לאופנוע</h3><dl><div><dt>אני מקבל</dt><dd><b>תיקים, מיגון וציוד לאופנוע.</b>כל מה שהופך אופנוע רגיל לבית לכמה חודשים.</dd></div><div><dt>אתם מקבלים</dt><dd>הציוד שלכם בתמונות ובסרטונים לאורך כל הדרך, עמוס ומאובק, כמו שהוא אמור להיות.</dd></div></dl></div><figure><img src="img/lipez.jpg" width="1300" height="975" alt="אופנוע עמוס בתיקים וארגזים על דרך עפר" loading="lazy"><span class="at">סור ליפס, בוליביה, יוני 2019</span></figure></li>
-      <li class="row pane" data-g="join" data-p="r3" hidden style="--at:40% 50%"><div><h3>אופנוע</h3><dl><div><dt>אני מקבל</dt><dd><b>אני לא מחפש לשמור את האופנוע אחרי הטיול.</b>אני פתוח לשמוע הצעות ורעיונות איך אפשר לעזור בזה.</dd></div><div><dt>אתם מקבלים</dt><dd><b>סרט או כמה פרקים על האופנוע, בעברית, של אחד משלנו.</b>מהקילומטר הראשון עד האחרון. חול, נהרות, ומעבר הרים בגובה 4,655 מטר.</dd></div></dl></div><figure><img src="img/jump.jpg" width="1300" height="731" alt="קפיצה עם אופנוע במדבר, מעל מפרץ" loading="lazy"><span class="at">דרום אמריקה, 2019</span></figure></li>
+      <li class="row pane" data-g="join" data-p="r3" hidden style="--at:40% 50%"><div><h3>אופנוע</h3><dl><div><dt>אני מקבל</dt><dd><b>אני לא מחפש לשמור את האופנוע אחרי הטיול.</b>אני פתוח לשמוע הצעות ורעיונות איך אפשר לעזור בזה.</dd></div><div><dt>אתם מקבלים</dt><dd><b>סרט או כמה פרקים על האופנוע, בעברית, של אחד משלנו.</b>מהקילומטר הראשון עד האחרון. חול, נהרות, ומעבר הרים בגובה 4,655 מטר.</dd></div></dl></div><figure><img src="img/jump.jpg" width="1100" height="619" alt="קפיצה עם אופנוע במדבר, מעל מפרץ" loading="lazy"><span class="at">דרום אמריקה, 2019</span></figure></li>
       <li class="row pane" data-g="join" data-p="r4" hidden style="--at:40% 50%"><div><h3>ציוד צילום</h3><dl><div><dt>אני מקבל</dt><dd><b>מצלמה, רחפן ומיקרופון.</b>קטנים, קלים, ושעומדים באבק ובקור.</dd></div><div><dt>אתם מקבלים</dt><dd>תמונות וסרטונים ממקומות שקשה להגיע אליהם, וכולם צולמו בציוד שלכם.</dd></div></dl></div><figure><img src="img/helmet.jpg" width="1300" height="731" alt="מצלמת אקסטרים על קסדה מול הרים" loading="lazy"><span class="at">הפירנאים, אוגוסט 2023</span></figure></li>
     </ul>
     <div class="talk"><p class="big">יש מקום ללוגו שלכם על הארגז</p><div class="mail"><bdi dir="ltr" id="addr">danielankel@gmail.com</bdi><button class="copy" id="copy">להעתיק את המייל</button></div></div>
@@ -502,7 +505,7 @@ dialog p{color:var(--cotton);font-weight:600;text-align:center;padding-top:12px}
 <section class="kid"><div class="hv"><img src="img/kid.jpg" width="1500" height="887" alt="על אופנוע צעצוע של גן שעשועים, בילדות" loading="lazy"></div><p>האופנוע הראשון שלי<small>שקל לסיבוב.</small></p></section>
 </main>
 
-<footer><details><summary>קרדיטים לתמונות ולמפות</summary><ul><li>מטאורה: <bdi>stephanemat</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Grece2011-087.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 3.0</bdi></a></li><li>קזבגי: <bdi>Peter from Bern, Switzerland</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Rain_in_Tsminda_Sameba.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 2.0</bdi></a></li><li>אסטרחן: <bdi>Alexxx1979</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Astrakhan_Kremlin_P5090805_2200.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>בוז׳ירה: <bdi>Berik Aday</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Bozzhyra_valley,_Mangistau_region,_Kazakhstan.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>חיווה: <bdi>Bgag</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Kalta_Minor_05.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC0</bdi></a></li><li>סמרקנד: <bdi>Kraftabbas</bdi>, <a href="https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4._%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C-%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D0%B0%D0%BD.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>מעבר אק־באיטל: <bdi>Kondephy</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Ak_Baital_Pass_1.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>דרך הפמיר: <bdi>Hans Birger Nilsen</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Along_M41_road_Kyrgyzstan_(1)_(32463007571).jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 2.0</bdi></a></li><li>סונג קול: <bdi>Ninara from Helsinki, Finland</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Song-Kul,_Kyrgyzstan_(43670184405).jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY 2.0</bdi></a></li><li>הרי אלטאי, רוסיה: <bdi>Alexandr frolov</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Lake_Akkul,_Altai_Republic,_Russia.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>הרי אלטאי, מונגוליה: <bdi>Altaihunters</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Kazakh_Eagle_Hunter.JPG" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 3.0</bdi></a></li><li>אולן בטור: <bdi>Marcin Konsek</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Zesp%C3%B3%C5%82_klasztoru_Gandan_(07).jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>פסי העיטור, מנזר גנדן באולן בטור: <bdi>Pierre André Leclercq</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Oulan-Bator.-_Queti_in_Gandan_Monastery.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>נתוני גובה: <bdi>AWS Terrain Tiles</bdi>. קווי מפה: <bdi>Natural Earth</bdi>.</li><li>תמונות הכתבות והתמונות עם הסמל של מוטו: מגזין מוטו. תמונות ראלי דקאר פורסמו שם.</li><li>הרכיבה על <bdi>Yamaha WR250R</bdi>: אריק רוזנבלום.</li><li>שאר התמונות והסרטונים: שלי.</li></ul></details></footer>
+<footer><a href="https://www.youtube.com/@dirtysideupadv" target="_blank" rel="noopener"><img class="mark" src="img/logo.svg" alt="Dirty Side Up, הערוץ שלי ביוטיוב" loading="lazy"></a><details><summary>קרדיטים לתמונות ולמפות</summary><ul><li>מטאורה: <bdi>stephanemat</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Grece2011-087.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 3.0</bdi></a></li><li>קזבגי: <bdi>Peter from Bern, Switzerland</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Rain_in_Tsminda_Sameba.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 2.0</bdi></a></li><li>אסטרחן: <bdi>Alexxx1979</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Astrakhan_Kremlin_P5090805_2200.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>בוז׳ירה: <bdi>Berik Aday</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Bozzhyra_valley,_Mangistau_region,_Kazakhstan.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>חיווה: <bdi>Bgag</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Kalta_Minor_05.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC0</bdi></a></li><li>סמרקנד: <bdi>Kraftabbas</bdi>, <a href="https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4._%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C-%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D0%B0%D0%BD.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>מעבר אק־באיטל: <bdi>Kondephy</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Ak_Baital_Pass_1.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>דרך הפמיר: <bdi>Hans Birger Nilsen</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Along_M41_road_Kyrgyzstan_(1)_(32463007571).jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 2.0</bdi></a></li><li>סונג קול: <bdi>Ninara from Helsinki, Finland</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Song-Kul,_Kyrgyzstan_(43670184405).jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY 2.0</bdi></a></li><li>הרי אלטאי, רוסיה: <bdi>Alexandr frolov</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Lake_Akkul,_Altai_Republic,_Russia.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>הרי אלטאי, מונגוליה: <bdi>Altaihunters</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Kazakh_Eagle_Hunter.JPG" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 3.0</bdi></a></li><li>אולן בטור: <bdi>Marcin Konsek</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Zesp%C3%B3%C5%82_klasztoru_Gandan_(07).jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>פסי העיטור, מנזר גנדן באולן בטור: <bdi>Pierre André Leclercq</bdi>, <a href="https://commons.wikimedia.org/wiki/File:Oulan-Bator.-_Queti_in_Gandan_Monastery.jpg" target="_blank" rel="noopener"><bdi>Wikimedia Commons, CC BY-SA 4.0</bdi></a></li><li>נתוני גובה: <bdi>AWS Terrain Tiles</bdi>. קווי מפה: <bdi>Natural Earth</bdi>.</li><li>תמונות הכתבות והתמונות עם הסמל של מוטו: מגזין מוטו. תמונות ראלי דקאר פורסמו שם.</li><li>הרכיבה על <bdi>Yamaha WR250R</bdi>: אריק רוזנבלום.</li><li>שאר התמונות והסרטונים: שלי.</li></ul></details></footer>
 <dialog id="box"><img alt=""><p></p></dialog>
 
 <script>
@@ -532,7 +535,7 @@ const LAND={bo:['בוליביה',.295,.645,[['dakar','אנדרטת הדקאר, �
  /* the dot and the line answer the pointer like the name does; leaving waits a moment, so crossing from one to the other does not blink */
  let gone;const over=c=>{clearTimeout(gone);peek(c)},out=()=>{clearTimeout(gone);gone=setTimeout(()=>peek(null),120)};
  $$('.hit,.dot',G).forEach(e=>{const c=e.dataset.c;e.onpointerenter=()=>over(c);e.onpointerleave=out;e.onclick=()=>show(c)});
- const mark=c=>keys.forEach(k=>{const on=k===c;EL[k].forEach(e=>e.classList.toggle('on',on));$('#l-'+k).style.stroke=on?'#F5A524':''});
+ const mark=c=>keys.forEach(k=>{const on=k===c;EL[k].forEach(e=>e.classList.toggle('on',on));$('#l-'+k).style.stroke=on?'#D3F04A':''});
  function peek(c){mark(c);if(!c){pk.classList.add('off');return}const [n,,,p]=LAND[c];pk.firstElementChild.innerHTML=p.length?`<img src="img/${p[0][0]}.jpg" alt="">`:`<div style="height:100%;${zoomBg(c)}"></div>`;$('b',pk).textContent=n;$('span',pk).textContent=p.length?p[0][1]:(LAND[c][4]||'');pk.classList.remove('off')}
  let now;peek('bo');peek(null);
  function pic(c,i){const p=LAND[c][3];if(!p.length){ph.innerHTML=`<div style="position:absolute;inset:0;${zoomBg(c)}"></div>`;$('p',side).textContent=LAND[c][4]||'';return}
@@ -552,9 +555,9 @@ const DESK=[["יומן מסע",[["יוצאים לדרך","j1","https://motomagaz
 
 /* ---- films play in the page, from the first second. A long one arrives in pieces and is stitched while it plays */
 const FILM={yael:{src:'v/yael.mp4'},india:{dir:'v/india/',at:[0.0, 24.08, 48.08, 72.08, 96.08, 120.08, 144.08, 168.08, 192.08, 216.08, 240.08, 264.08, 288.08, 312.08, 336.08, 360.08, 384.08, 408.08, 432.08, 456.08, 480.08, 504.08, 528.08, 552.08, 576.08, 600.08, 624.08, 648.08, 672.08, 696.08, 720.08],end:728.3}};
-$$('.cinema').forEach(c=>{const v=$('video',c),f=FILM[c.dataset.film];$('.play',c).onclick=async()=>{c.classList.add('on');v.controls=true;if(!v.currentSrc){if(f.src)v.src=f.src;else stitch(v,f)}v.play().catch(()=>{});v.focus({preventScroll:true})}});
+$$('.cinema').forEach(c=>{const v=$('video',c),f=FILM[c.dataset.film];$('.play',c).onclick=async()=>{c.classList.add('on');if(c.dataset.yt){const y=document.createElement('iframe');y.src='https://www.youtube-nocookie.com/embed/'+c.dataset.yt+'?autoplay=1&rel=0&playsinline=1';y.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';y.allowFullscreen=true;y.title='פרק 1 מאירופה';c.append(y);return}v.controls=true;if(!v.currentSrc){if(f.src)v.src=f.src;else stitch(v,f)}v.play().catch(()=>{});v.focus({preventScroll:true})}});
 
-$$('.tabs[data-g]').forEach(T=>{const B=$$('button',T),Pn=$$(`.pane[data-g="${T.dataset.g}"]`);B.forEach(b=>b.onclick=()=>{B.forEach(q=>q.setAttribute('aria-selected',q===b));Pn.forEach(p=>{const on=p.dataset.p===b.dataset.p;p.hidden=!on;if(!on)$$('video',p).forEach(v=>v.pause())})})});
+$$('.tabs[data-g]').forEach(T=>{const B=$$('button',T),Pn=$$(`.pane[data-g="${T.dataset.g}"]`);B.forEach(b=>b.onclick=()=>{B.forEach(q=>q.setAttribute('aria-selected',q===b));Pn.forEach(p=>{const on=p.dataset.p===b.dataset.p;p.hidden=!on;if(!on){$$('video',p).forEach(v=>v.pause());$$('.cinema iframe',p).forEach(y=>{y.parentNode.classList.remove('on');y.parentNode.removeChild(y)})}})})});
 $$('.cinema video').forEach(v=>v.addEventListener('play',()=>$$('.cinema video').forEach(o=>o!==v&&o.pause())));
 function stitch(v,f){const MS=window.ManagedMediaSource||window.MediaSource,type='video/mp4; codecs="avc1.64001f, mp4a.40.2"',N=f.at.length,name=i=>`${f.dir}h${String(i).padStart(2,'0')}.mp4`;
  let miss=0,off=false;const chain=()=>{off=true;let i=0;v.src=name(0);v.play().catch(()=>{});v.addEventListener('ended',()=>{if(++i<N){v.src=name(i);v.play()}});};
@@ -588,7 +591,7 @@ $$('.bolt').forEach(d=>d.addEventListener('toggle',()=>{if(!d.open)$$('video[con
 
 /* ---- elevation profile: real heights along the line, by distance */
 const KNOWN={pamir2:4655,songkol:3016};const PR=ROUTE.prof,top_=5200;{const n=PR.length-1,pt=PR.map((v,i)=>`${(i/n*1000).toFixed(1)},${(100-v/top_*92).toFixed(1)}`).join(' ');
- $('#prof').innerHTML=`<svg viewBox="0 0 1000 100" preserveAspectRatio="none" role="img" aria-label="פרופיל הגבהים של המסלול"><defs><clipPath id="cp"><rect id="cr" x="0" y="-20" width="0" height="140"/></clipPath></defs><polygon points="0,100 ${pt} 1000,100" fill="#F3ECF4" opacity=".42"/><polygon clip-path="url(#cp)" points="0,100 ${pt} 1000,100" fill="#E0304A"/></svg><output></output>`}
+ $('#prof').innerHTML=`<svg viewBox="0 0 1000 100" preserveAspectRatio="none" role="img" aria-label="פרופיל הגבהים של המסלול"><defs><clipPath id="cp"><rect id="cr" x="0" y="-20" width="0" height="140"/></clipPath></defs><polygon points="0,100 ${pt} 1000,100" fill="#F6F2EA" opacity=".42"/><polygon clip-path="url(#cp)" points="0,100 ${pt} 1000,100" fill="#D3F04A"/></svg><output></output>`}
 /* how far along the line a point is, 0 to 1. First by the straight pieces; the map sharpens it once the curve exists */
 const along=(()=>{const A=ROUTE.ar,w=ROUTE.way.map(p=>[p[0]*A,p[1]]),L=[0];for(let i=1;i<w.length;i++)L.push(L[i-1]+Math.hypot(w[i][0]-w[i-1][0],w[i][1]-w[i-1][1]));
   return p=>{let b=0,d=9;ROUTE.way.forEach((q,i)=>{const e=Math.hypot((q[0]-p[0])*A,q[1]-p[1]);if(e<d){d=e;b=i}});return L[b]/L[L.length-1]}})();
@@ -616,11 +619,11 @@ async function boot(){
   const hW=(x,z)=>hAt(x/W+.5,z/H+.5)*HZ,P=(u,v,l=0)=>new THREE.Vector3((u-.5)*W,hAt(u,v)*HZ+l,(v-.5)*H);
   const tc=document.createElement('canvas');tc.width=tex.width;tc.height=tex.height;const c=tc.getContext('2d');c.drawImage(tex,0,0);
   const R=new THREE.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,2));
-  const S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(34,1,.1,100);S.fog=new THREE.Fog(0x281B34,21,46);
+  const S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(34,1,.1,100);S.fog=new THREE.Fog(0x1B2C3D,21,46);
   /* country names sit on their own sheet above the mountains, so the relief never bends them */
   const lc=document.createElement('canvas');lc.width=tc.width;lc.height=tc.height;const l=lc.getContext('2d');l.textAlign='center';l.textBaseline='middle';l.direction='rtl';
-  ROUTE.names.forEach(([n,u,v])=>{const sea=n.startsWith('הים')||n==='יוון';l.font=`800 ${sea?50:66}px Assistant`;l.fillStyle=sea?'rgba(243,236,244,.8)':'rgba(40,14,44,.8)';l.fillText(n,u*lc.width,v*lc.height)});
-  ROUTE.towns.forEach(([n,u,v])=>{const x=u*lc.width,y=v*lc.height;l.fillStyle='#160F2E';l.beginPath();l.arc(x,y,10,0,7);l.fill();l.fillStyle='#F3ECF4';l.beginPath();l.arc(x,y,5.5,0,7);l.fill();l.font='800 40px Assistant';l.lineJoin='round';l.lineWidth=9;l.strokeStyle='rgba(243,236,244,.82)';l.strokeText(n,x,y+37);l.fillStyle='#160F2E';l.fillText(n,x,y+37)});
+  ROUTE.names.forEach(([n,u,v])=>{const sea=n.startsWith('הים')||n==='יוון';l.font=`800 ${sea?50:66}px Assistant`;l.fillStyle=sea?'rgba(246,242,234,.8)':'rgba(20,32,45,.8)';l.fillText(n,u*lc.width,v*lc.height)});
+  ROUTE.towns.forEach(([n,u,v])=>{const x=u*lc.width,y=v*lc.height;l.fillStyle='#22364A';l.beginPath();l.arc(x,y,10,0,7);l.fill();l.fillStyle='#F6F2EA';l.beginPath();l.arc(x,y,5.5,0,7);l.fill();l.font='800 40px Assistant';l.lineJoin='round';l.lineWidth=9;l.strokeStyle='rgba(246,242,234,.82)';l.strokeText(n,x,y+37);l.fillStyle='#22364A';l.fillText(n,x,y+37)});
   const t=new THREE.CanvasTexture(tc);t.anisotropy=R.capabilities.getMaxAnisotropy();
   const g=new THREE.PlaneGeometry(W,H,448,188);g.rotateX(-Math.PI/2);const p=g.attributes.position;
   for(let i=0;i<p.count;i++)p.setY(i,hAt(p.getX(i)/W+.5,p.getZ(i)/H+.5)*HZ);
@@ -636,7 +639,7 @@ async function boot(){
       for(const s of[-1,1]){const ex=q.x+n.x*r*s,ez=q.z+n.y*r*s;a.push(ex,Math.max(hW(ex,ez),oy)+l,ez)}
       if(i<NP){const z=i*2,gap=i>=i0&&i<i1&&((i-i0)/9|0)%2===1;gap?ix.push(z,z,z,z,z,z):ix.push(z,z+1,z+2,z+1,z+3,z+2)}}
     const b=new THREE.BufferGeometry();b.setAttribute('position',new THREE.Float32BufferAttribute(a,3));b.setIndex(ix);const m=new THREE.Mesh(b,new THREE.MeshBasicMaterial({color:col,side:THREE.DoubleSide,transparent:true,opacity:op}));m.renderOrder=2;S.add(m);return b};
-  strip(.024,.045,0x8E1734,.6);const ink=strip(.056,.06,0xE0304A,1);
+  strip(.024,.045,0x2B4259,.6);const ink=strip(.056,.06,0xD3F04A,1);
   const pins=ROUTE.stops.map((s,i)=>{const b=document.createElement('button');b.className='pin';b.textContent=s.n;b.onclick=()=>jump(i);stage.append(b);return{b,v:P(s.p[0],s.p[1],.12)}});
   $('.flat',stage).remove();stage.prepend(R.domElement);
   let w,h;const size=()=>{w=stage.clientWidth;h=stage.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();still=0};
