@@ -275,9 +275,9 @@ h2{font:800 clamp(3.7rem,11.4vw,11.2rem)/.84 var(--display);letter-spacing:-.045
 .globe line{stroke:var(--cotton);stroke-width:1.5;vector-effect:non-scaling-stroke;transition:stroke .2s}
 .globe line.hit{stroke:transparent;stroke-width:20;pointer-events:stroke;cursor:pointer}
 .globe circle,.dot{fill:var(--cotton)}
-.dot{position:absolute;width:11px;height:11px;margin:-5.5px;border-radius:50%;background:var(--cotton);box-shadow:0 0 0 3px rgba(34,54,74,.6);transition:transform .25s var(--out),background-color .2s;cursor:pointer}
+.dot{position:absolute;width:11px;height:11px;margin:-5.5px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 3px rgba(246,242,234,.92);transition:transform .25s var(--out),background-color .2s;cursor:pointer}
 .dot::before{content:"";position:absolute;inset:-10px;border-radius:50%}
-.dot.on{transform:scale(1.7);background:var(--saffron)}
+.dot.on{transform:scale(1.7);background:var(--ink)}
 .land{position:absolute;transform:translate(-50%,-50%);padding:7px 12px 8px;border-radius:5px;background:var(--ink);font-weight:800;font-size:clamp(.92rem,1.18vw,1.2rem);line-height:1;white-space:nowrap;transition:background-color .2s,color .2s,transform .2s var(--out)}
 .land::before{content:"";position:absolute;inset:-7px -3px}
 .land.on{background:var(--saffron);color:var(--ink);transform:translate(-50%,-50%) scale(1.1);z-index:4}
